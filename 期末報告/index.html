@@ -15,9 +15,33 @@ section,h3,h4{scroll-margin-top:110px}h4{font-size:1.12rem;margin:1.6em 0 .7em;l
 .back{display:inline-block;margin-top:18px}.links{margin-bottom:10px}
 @media(max-width:700px){.report-nav{position:static}section,h3,h4{scroll-margin-top:16px}}
 
+
+/* 報告導覽 */
+.report-sidebar{position:fixed;inset:0 auto 0 0;width:250px;background:#e8ddc5;border-right:1px solid #b8aa90;padding:28px 18px;overflow-y:auto;z-index:8}
+.side-brand{font-weight:700;font-size:1.2rem;color:#173744;border-bottom:2px solid #176b68;padding:0 8px 15px}
+.report-sidebar nav,.mobile-nav nav{display:flex;flex-direction:column;gap:4px;padding:12px 0}
+.report-sidebar nav a,.mobile-nav nav a,.side-links a{background:transparent;border:0;border-radius:4px;padding:9px 10px;font-size:.95rem;font-weight:600;text-decoration:none;line-height:1.5}
+.report-sidebar nav a:hover,.mobile-nav nav a:hover,.side-links a:hover,[aria-current="location"]{background:#fffaf0;color:#115955}
+.side-label{font-weight:700;color:#50646a;border-top:1px solid #b8aa90;padding:14px 8px 5px;font-size:.85rem}
+.side-links{display:flex;flex-direction:column;gap:3px}
+.mobile-nav{display:none}
+section,h3,h4{scroll-margin-top:20px}
+@media(min-width:1000px){body{padding-left:250px}}
+@media(max-width:999px){
+ .report-sidebar{display:none}
+ .mobile-nav{display:block;position:sticky;top:0;z-index:8;background:#e8ddc5;border-bottom:1px solid #b8aa90}
+ .mobile-nav summary{cursor:pointer;padding:12px 20px;font-weight:700;list-style:none;color:#173744}
+ .mobile-nav summary::-webkit-details-marker{display:none}
+ .mobile-nav details[open]{max-height:75vh;overflow-y:auto;padding-bottom:10px}
+ .mobile-nav nav,.mobile-nav .side-links{padding:0 14px 8px}
+ .mobile-nav .side-label{margin:4px 20px}
+ section,h3,h4{scroll-margin-top:64px}
+}
 </style></head><body>
 <header><div class="num">教育史期末報告</div><h1>從資訊素養走向 AI 素養</h1><p>教育史脈絡中的素養演進與課程轉型</p><div>報告者：D11501006 陳妤蓁　｜　指導老師：鄭玉卿老師<br>2026 年 12 月 24 日</div></header>
-<div class="report-nav"><nav aria-label="報告章節導覽">
+<aside class="report-sidebar">
+<div class="side-brand">教育史期末報告</div>
+<nav aria-label="報告章節導覽">
 <a href="#abstract">摘要</a>
 <a href="#intro">壹、前言</a>
 <a href="#literature">貳、文獻探討</a>
@@ -25,7 +49,21 @@ section,h3,h4{scroll-margin-top:110px}h4{font-size:1.12rem;margin:1.6em 0 .7em;l
 <a href="#change">肆、雙重視角下 AI 時代的社會變遷</a>
 <a href="#conclusion">伍、結論</a>
 <a href="#references">參考文獻</a>
-</nav></div><main id="top"><div class="links"><a class="button" href="../index.html">報告首頁</a><a class="button" href="期末報告.pdf" download>下載期末報告 PDF</a><a class="button" href="期末簡報.pptx">下載期末簡報</a></div>
+</nav>
+<div class="side-label">報告與下載</div><div class="side-links"><a class="button" href="../index.html">報告首頁</a><a class="button" href="期末報告.pdf" download>下載期末報告 PDF</a><a class="button" href="期末簡報.pptx">下載期末簡報</a></div>
+</aside>
+<div class="mobile-nav"><details><summary>☰　報告導覽</summary>
+<nav aria-label="行動版報告章節導覽">
+<a href="#abstract">摘要</a>
+<a href="#intro">壹、前言</a>
+<a href="#literature">貳、文獻探討</a>
+<a href="#taiwan">參、臺灣教育實踐與課程轉型</a>
+<a href="#change">肆、雙重視角下 AI 時代的社會變遷</a>
+<a href="#conclusion">伍、結論</a>
+<a href="#references">參考文獻</a>
+</nav>
+<div class="side-label">報告與下載</div><div class="side-links"><a class="button" href="../index.html">報告首頁</a><a class="button" href="期末報告.pdf" download>下載期末報告 PDF</a><a class="button" href="期末簡報.pptx">下載期末簡報</a></div>
+</details></div><main id="top">
 <section id="abstract"><h2>摘要</h2>
 <p>本研究從教育史角度探討資訊素養走向 AI 素養的歷史脈絡與課程轉型。研究採歷史文獻分析，整理資訊素養的歷史源流、數位與媒介素養的發展、AI 教學四階段的歷史演進，並分析生成式 AI 與 AI 代理人對課程及教學角色的影響。另以臺灣因材網與臺北酷 AI 為案例，說明教育平台如何進入學校。分析指出，素養能力隨資訊環境擴展，查證、媒介判讀與自主思考仍是 AI 協作的基礎。課程設計須兼顧教師引導、學生獨立表達與學習機會公平。教育社會學觀點則有助於理解制度、文化與平台規則如何形塑教學實踐。</p>
 <p>關鍵字：資訊素養、AI 素養、教育史、課程轉型、教育科技</p>
@@ -167,4 +205,19 @@ section,h3,h4{scroll-margin-top:110px}h4{font-size:1.12rem;margin:1.6em 0 .7em;l
 <p>教育部（2024）。生成式 AI 學習夥伴 e 度導入說明。<a href="https://dept.moe.gov.tw/ed2700/News_Content.aspx?n=727087A8A1328DEE&amp;s=28869789E28E14F9">https://dept.moe.gov.tw/ed2700/News_Content.aspx?n=727087A8A1328DEE&amp;s=28869789E28E14F9</a></p>
 <p>臺北市政府教育局（2023）。酷 AI 正式上線公告。<a href="https://www.doe.gov.taipei/News_Content.aspx?n=B3DDF0458F0FFC11&amp;s=A42DF904053B3243">https://www.doe.gov.taipei/News_Content.aspx?n=B3DDF0458F0FFC11&amp;s=A42DF904053B3243</a></p>
 <p>臺北市政府教育局。酷 AI 系統升級與跨縣市合作說明。<a href="https://www.doe.gov.taipei/News_Content.aspx?n=B3DDF0458F0FFC11&amp;s=D61C640B88AFA0F3">https://www.doe.gov.taipei/News_Content.aspx?n=B3DDF0458F0FFC11&amp;s=D61C640B88AFA0F3</a></p>
-</section></main><footer>教育史期末報告</footer></body></html>
+</section></main><footer>教育史期末報告</footer><script>
+const menu=document.querySelector('.mobile-nav details');
+document.querySelectorAll('.mobile-nav a').forEach(a=>a.addEventListener('click',()=>{menu.open=false}));
+const sections=[...document.querySelectorAll('main > section[id]')];
+function markSection(){
+ let current=sections[0];
+ for(const section of sections){if(section.getBoundingClientRect().top<=100)current=section}
+ document.querySelectorAll('.report-sidebar nav a,.mobile-nav nav a').forEach(a=>{
+  if(current && a.getAttribute('href')==='#'+current.id)a.setAttribute('aria-current','location');
+  else a.removeAttribute('aria-current');
+ });
+}
+let pending=false;
+window.addEventListener('scroll',()=>{if(!pending){pending=true;requestAnimationFrame(()=>{markSection();pending=false})}},{passive:true});
+window.addEventListener('hashchange',markSection);markSection();
+</script></body></html>
